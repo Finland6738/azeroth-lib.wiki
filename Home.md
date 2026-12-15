@@ -2,6 +2,8 @@
 
 # AzerothLib
 
+![AzerothLib logo: an old book with two parchment scrolls on it and a ribbon of green light rising from them](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-lib/images/logo.webp)
+
 **Small, independent libraries for World of Warcraft addons.**
 
 AzerothLib is a set of modules for addon developers. Each module is one Lua file registered with LibStub, and none needs
