@@ -2,7 +2,7 @@
 
 # AzerothLib
 
-![AzerothLib logo: an old book with two parchment scrolls on it and a ribbon of green light rising from them](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-lib/images/logo.webp)
+![AzerothLib logo: an old book with two parchment scrolls on it and a ribbon of green light rising from them](https://raw.githubusercontent.com/wiki/Finland6738/azeroth-lib/images/social-preview.jpg)
 
 **Small, independent libraries for World of Warcraft addons.**
 
